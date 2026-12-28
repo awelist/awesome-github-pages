@@ -1,41 +1,81 @@
-doc "Awesome Name" {
+doc "Awesome GitHub Pages" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome resources, tools, templates, and tips for using [GitHub Pages](https://pages.github.com/) to host static websites and project documentation for free.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | GitHub Pages is a popular option for developers, educators, and open-source contributors to quickly publish content online. This list highlights helpful tools and guides to supercharge your GitHub Pages experience.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Getting Started" {
+    | - [GitHub Pages Documentation](https://docs.github.com/en/pages) – Official documentation to set up and customize GitHub Pages.
+    | - [GitHub Pages Basics](https://pages.github.com/) – Quick start guide.
+    | - [Jekyll Docs](https://jekyllrb.com/docs/) – Most GitHub Pages sites use Jekyll by default.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Generators and Frameworks" {
+    | - [Jekyll](https://jekyllrb.com/) – Default SSG for GitHub Pages, ideal for blogs and documentation.
+    | - [Hugo](https://gohugo.io/) – Fast, flexible static site generator with GitHub Pages support.
+    | - [Docusaurus](https://docusaurus.io/) – Optimized for documentation sites with versioning.
+    | - [MkDocs](https://www.mkdocs.org/) – Simple, YAML-configured static documentation generator.
+    | - [Zola](https://www.getzola.org/) – Static site engine written in Rust, easy to integrate with GitHub Pages.
+    | - [VitePress](https://vitepress.dev/) – Vue-powered static site generator, can be deployed to GitHub Pages.
+  }
+
+  section "Themes and Templates" {
+    | - [Jekyll Themes](https://jekyllthemes.io/) – Collection of ready-to-use themes.
+    | - [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) – Popular Jekyll theme for GitHub Pages.
+    | - [Just the Docs](https://just-the-docs.github.io/just-the-docs/) – Jekyll theme for project documentation.
+    | - [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) – Feature-rich theme focused on blogging.
+    | - [Beautiful Jekyll](https://beautifuljekyll.com/) – Easy-to-use starter template.
+  }
+
+  section "Tools and Plugins" {
+    | - [gh-pages](https://www.npmjs.com/package/gh-pages) – NPM package to publish directly to GitHub Pages from CI/CD.
+    | - [jekyll-seo-tag](https://github.com/jekyll/jekyll-seo-tag) – Easy SEO meta tags plugin for Jekyll.
+    | - [Jekyll Admin](https://github.com/jekyll/jekyll-admin) – Visual admin interface for managing your Jekyll site.
+    | - [Jemoji](https://github.com/jekyll/jemoji) – GitHub-style emoji support for Jekyll.
+    | - [html-proofer](https://github.com/gjtorikian/html-proofer) – Lint and validate your GitHub Pages output.
+  }
+
+  section "Enhancements" {
+    | - [Cloudflare](https://www.cloudflare.com/) – Add CDN, caching, and security features to your GitHub Pages site.
+    | - [Plausible Analytics](https://plausible.io/) – Lightweight, privacy-friendly web analytics.
+    | - [Giscus](https://giscus.app/) – Comment system powered by GitHub Discussions.
+    | - [Algolia DocSearch](https://docsearch.algolia.com/) – Powerful search for documentation sites.
+  }
+
+  section "Learning Resources" {
+    | - [GitHub Pages Crash Course – freeCodeCamp](https://www.youtube.com/watch?v=2MsN8gpT6jY)
+    | - [Creating a Personal Website on GitHub Pages – Codecademy](https://www.codecademy.com/learn/deploy-a-website)
+    | - [Deploying a Hugo Site to GitHub Pages](https://gohugo.io/hosting-and-deployment/hosting-on-github/)
+  }
+
+  section "Showcases" {
+    | - [academicpages](https://github.com/academicpages/academicpages.github.io) – Jekyll template for academic personal websites.
+    | - [GitHub’s own blog](https://github.blog/) – Uses GitHub Pages and Jekyll.
+    | - [Jekyll Theme Catalog](https://pages-themes.github.io/) – Official themes by GitHub.
+  }
+
+  section "Alternatives and Extensions" {
+    | - [Netlify](https://www.netlify.com/) – Advanced CI/CD, forms, functions, and redirects.
+    | - [Cloudflare Pages](https://pages.cloudflare.com/) – Git-integrated, high-performance hosting.
+    | - [Vercel](https://vercel.com/) – Ideal for Next.js and frontend apps.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Static Website Services](https://github.com/brandonhimpfen/awesome-static-website-services)
+    | - [Awesome Jekyll](https://github.com/brandonhimpfen/awesome-jekyll)
+    | - [Awesome JAMstack](https://github.com/brandonhimpfen/awesome-jamstack)
   }
 
   section "Contribute" {
@@ -45,17 +85,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
